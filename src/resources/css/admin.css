@@ -1,0 +1,29 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+.root {
+     -fx-background-color: #FFFFFF;
+}
+.table_view {
+	-fx-font-family: Poppins;
+	-fx-font-size: 1.2em;
+}
+.table-column {
+	-fx-alignment: CENTER;
+}
+.scroll_pane {
+	-fx-alignment: CENTER;
+}
+.field {
+	-fx-max-width: 250px;
+	-fx-alignment: CENTER;
+}
+.tab {
+	-fx-font-size: 2em;
+	-fx-max-height: 100px;
+}
+.title_separator {
+	-fx-font-weight: bold;
+	-fx-font-size: 2em;
+	-fx-padding: 10px;
+    -fx-border-insets: 10px;
+    -fx-background-insets: 10px;
+}

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="300.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controllers.AddSquadraController">
+   <top>
+      <Label alignment="CENTER" contentDisplay="CENTER" text="AGGIUNGI SQUADRA" textAlignment="CENTER" BorderPane.alignment="CENTER">
+         <font>
+            <Font name="Poppins Medium" size="30.0" />
+         </font>
+         <BorderPane.margin>
+            <Insets top="20.0" />
+         </BorderPane.margin></Label>
+   </top>
+   <center>
+      <VBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <VBox alignment="CENTER">
+               <children>
+                  <Label text="Nome">
+                     <font>
+                        <Font name="Poppins Regular" size="15.0" />
+                     </font></Label>
+                  <TextField fx:id="nome_field" alignment="CENTER" maxWidth="200.0">
+                     <font>
+                        <Font name="Poppins Regular" size="13.0" />
+                     </font></TextField>
+               </children>
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+            </VBox>
+            <VBox alignment="CENTER">
+               <children>
+                  <Label text="Note">
+                     <font>
+                        <Font name="Poppins Regular" size="15.0" />
+                     </font></Label>
+                  <TextField fx:id="note_field" alignment="CENTER" maxWidth="200.0">
+                     <font>
+                        <Font name="Poppins Regular" size="13.0" />
+                     </font></TextField>
+               </children>
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+            </VBox>
+            <VBox alignment="CENTER">
+               <children>
+                  <Label text="Punti">
+                     <font>
+                        <Font name="Poppins Regular" size="15.0" />
+                     </font></Label>
+                  <TextField fx:id="punti_field" alignment="CENTER" maxWidth="100.0">
+                     <font>
+                        <Font name="Poppins Regular" size="13.0" />
+                     </font></TextField>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </center>
+   <bottom>
+      <Button fx:id="add_squadra_button" mnemonicParsing="false" onAction="#addSquadra" text="AGGIUNGI" BorderPane.alignment="CENTER">
+         <font>
+            <Font name="Poppins Bold" size="15.0" />
+         </font>
+         <BorderPane.margin>
+            <Insets bottom="10.0" />
+         </BorderPane.margin></Button>
+   </bottom>
+</BorderPane>
